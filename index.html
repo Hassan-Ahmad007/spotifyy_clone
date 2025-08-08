@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify</title>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div>
+          <img class="invert" src="./logo.svg" width="35px" alt="" />
+        </div>
+        <div >
+          <img class="hamburger" src="./hamburger.svg" alt="">
+        </div>
+        <div class="centernav">
+          <img class="invert" src="./home.svg" alt="" width="25px" />
+          <div class="searchbar">
+            <img class="invert" src="./search.svg" alt="" width="25px" />
+            <input
+              type="search"
+              placeholder="What do you want to play?"
+              name=""
+              id=""
+            />
+            <img class="invert" src="./browse.svg" alt="" width="25px" />
+          </div>
+          <div class="buttons">
+            <button class="btn sigupbtn">Signup</button>
+            <button class="btn loginbtn">Login</button>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <div class="leftside box">
+        <div class="librarysec">
+          <img class="invert" src="./library.svg" width="23px" alt="" />
+          <h3>Your Library</h3>
+          <img  class="close-btn" src="./cross.svg" width="15px" alt="" />
+        </div>
+        <section class="songlist">
+          <ul>
+            
+          </ul>
+        </section>
+        <footer>
+          <div class="links">
+            <div>
+              <a href="https://www.spotify.com/pk-en/legal/">Legal</a>
+            </div>
+            <div>
+              <a href="https://www.spotify.com/pk-en/safetyandprivacy/"
+                >Safety & Privacy Center</a
+              >
+            </div>
+            <div>
+              <a href="https://www.spotify.com/pk-en/legal/privacy-policy/"
+                >Privacy Policy</a
+              >
+            </div>
+            <div>
+              <a href="https://www.spotify.com/pk-en/legal/cookies-policy/"
+                >Cookies</a
+              >
+            </div>
+            <div>
+              <a href="https://www.spotify.com/pk-en/legal/privacy-policy/#s3"
+                >About Ads</a
+              >
+            </div>
+            <div>
+              <a href="https://www.spotify.com/pk-en/accessibility/"
+                >Accessibility</a
+              >
+            </div>
+          </div>
+
+          <button>
+            <img src="./globe.svg" class="invert" width="15px" alt="" />English
+          </button>
+        </footer>
+      </div>
+
+      <div class="rightside box">
+        <section class="spotifyplaylist">
+          <h1>Spotify playlist</h1>
+          <div class="container">
+          
+          
+          </div>
+        </section>
+
+        <div class="playbar">
+          <div class="seekbar">
+            <div class="circle">
+
+            </div>
+          </div>
+
+<div class="aboveseekbar">
+
+  <div class="songsinfo">
+    
+  </div>
+  <div class="songbuttons">
+    <img class="invert" id="previous" src="./previous.svg" alt="" />
+    <img class="invert" id="play"  src="playbutton.svg" alt="" />
+    <img class="invert"  id="next" src="./next.svg" alt="" />
+  </div>
+  <div class="time-vol">
+    <div class="songtime">
+    </div>
+    <div class="volume">
+      <img class="invert" width="25px" src="volume.svg" alt="">
+      <div class="range">
+        <input class="styled-range" type="range" name="" id="">
+      </div>
+    </div>
+  </div>
+</div>
+        </div>
+      </div>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

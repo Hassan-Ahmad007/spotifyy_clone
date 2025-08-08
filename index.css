@@ -1,0 +1,456 @@
+:root{
+  --a:0;
+}
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+header {
+  background-color: black;
+}
+body {
+  background-color: black;
+}
+nav {
+  display: flex;
+  max-width: 94vw;
+  justify-content: space-between;
+  margin: auto;
+  height: 65px;
+  align-items: center;
+}
+.searcgbar {
+  display: flex;
+}
+.centernav {
+  display: flex;
+}
+.invert {
+  filter: invert(1);
+}
+.searchbar {
+  background-color: #1f1f1f;
+  width: 45vw;
+  margin: 0 20px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+.searchbar:hover {
+  outline: 2px solid white;
+}
+.searchbar input {
+  border: none;
+  background-color: #1f1f1f;
+  width: 38vw;
+  height: 35px;
+  outline: none;
+  color: white;
+  font-size: 18px;
+}
+.btn {
+  width: 90px;
+  height: 40px;
+  border-radius: 40px;
+  border: none;
+}
+.sigupbtn {
+  background-color: black;
+  color: rgb(179, 179, 179);
+  font-size: large;
+}
+.buttons {
+  margin-right: 10px;
+}
+main {
+  display: flex;
+}
+.box {
+  background-color: #121212;
+}
+.leftside {
+  width: 25vw;
+  margin-right: 8px;
+  margin-left: 8px;
+  padding: 10px;
+  border-radius: 5px;
+  position: relative;
+  height: 86vh;
+  z-index: 100; /* Ensure it overlays content */
+  transition: left 0.5s ease-in-out; /* Smooth slide-in transition */
+}
+.rightside {
+  width: 80vw;
+  border-radius: 10px;
+  margin-right: 10px;
+  color: white;
+  position: relative;
+  height: 90vh;
+}
+.librarysec {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.librarysec :nth-child(2) {
+  color: rgb(179, 179, 179);
+}
+.librarysec :nth-child(3) {
+  position: absolute;
+  right: 30px;
+}
+.songlist {
+  color: white;
+  height: 300px;
+  padding: 0 4px;
+  overflow: auto;
+}
+
+footer {
+  min-height: 10vh;
+  background-color: #121212;
+  position: relative;
+}
+
+.links {
+  position: absolute;
+  padding: 20px 5px;
+  height: 10vh;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  top: 0px;
+}
+.links a {
+  font-size: small;
+  color: rgb(179, 179, 179);
+  text-decoration: none;
+}
+footer button {
+  display: flex;
+  align-items: center;
+  background-color: black;
+  color: white;
+  width: 90px;
+  gap: 10px;
+  padding: 10px;
+  height: 30px;
+  border: 2px solid white;
+  border-radius: 10px;
+  position: absolute;
+  top: 130px;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  width: 163px;
+  border-radius: 10px;
+  position: relative;
+}
+.card:hover {
+  background-color: #1f1f1f;
+  --a:1;
+  cursor: pointer;
+}
+
+.card :nth-child(1) {
+  position: absolute;
+  /* top: 190px; */
+  right: 23px;
+  opacity: var(--a);
+  transition: all 0.5s ease-in;
+}
+
+.card img {
+  width: 90%;
+  object-fit: contain;
+  border-radius: 15px;
+  margin-top: 10px;
+}
+.card h2 {
+  font-size: 20px;
+  align-self: flex-start;
+  padding-left: 10px;
+}
+.card p {
+  font-size: 15px;
+  color: #a5a3a3;
+  padding-bottom: 30px;
+  align-self: flex-start;
+  padding-left: 10px;
+}
+.spotifyplaylist {
+  margin: 40px 20px;
+  max-height: 60vh;
+  overflow-y: scroll;
+}
+
+.spotifyplaylist::-webkit-scrollbar {
+  width: 6px; /* Narrow scrollbar width */
+  height: 3px; /* Set a small height for the horizontal scrollbar (if needed) */
+}
+
+.songlist::-webkit-scrollbar {
+  width: 6px; /* Narrow scrollbar width */
+  height: 3px; /* Set a small height for the horizontal scrollbar (if needed) */
+}
+
+.spotifyplaylist::-webkit-scrollbar-track {
+  background: transparent; /* No white background */
+}
+.songlist::-webkit-scrollbar-track {
+  background: transparent; /* No white background */
+}
+
+.spotifyplaylist::-webkit-scrollbar-thumb {
+  background-color: #333; /* Dark scrollbar color */
+  border-radius: 10px; /* Rounded scrollbar edges */
+  min-height: 20px; /* Ensure thumb doesn't get too large */
+}
+.songlist::-webkit-scrollbar-thumb {
+  background-color: #333; /* Dark scrollbar color */
+  border-radius: 10px; /* Rounded scrollbar edges */
+  min-height: 20px; /* Ensure thumb doesn't get too large */
+}
+
+.spotifyplaylist::-webkit-scrollbar-thumb:hover {
+  background-color: #444; /* Slightly lighter on hover */
+}
+
+.songlist::-webkit-scrollbar-thumb:hover {
+  background-color: #444; /* Slightly lighter on hover */
+}
+
+.spotifyplaylist h1 {
+  margin-bottom: 20px;
+}
+.container {
+  display: flex;
+  flex-wrap: wrap;
+}
+.playbar {
+  width: 70%;
+  background-color: rgb(119, 197, 167);
+  padding: 14px 0;
+  display: flex;
+  height: 44px;
+  gap: 15px;
+  align-items: baseline;
+  /* right: 28px; */
+  justify-content: center;
+  position: fixed;
+  /* z-index: 200; */
+  bottom: 15px;
+  border-radius: 15px;
+}
+.songlist ul li {
+  list-style-type: none;
+  display: flex;
+  gap: 2px;
+  justify-content: space-between;
+  align-items: center;
+  border: 2px solid white;
+  padding: 5px;
+  border-radius: 10px;
+  margin: 10px 0;
+  font-size: 12px;
+  font-weight: 400;
+  cursor: pointer;
+}
+.musicinfo {
+  width: 120px;
+  overflow: hidden;
+}
+.songsinfo{
+  width: 276px;
+}
+.artistname {
+  width: 150px;
+  height: 16px;
+  overflow: hidden;
+  word-break: break-all;
+}
+.seekbar {
+  width: 97%;
+  height: 4px;
+  background-color: white;
+  position: absolute;
+  bottom: 8px;
+  border-radius: 15px;
+  cursor: pointer;
+}
+.circle {
+  width: 12px;
+  height: 12px;
+  border-radius: 100%;
+  background-color: #ffffff;
+  position: relative;
+  bottom: 5px;
+  left: 0%;
+  transition: left 0.5s;
+}
+.aboveseekbar {
+  display: flex;
+  justify-content: space-between;
+  width: 92%;
+  font-size: 14px;
+  color: black;
+  font-weight: 700;
+}
+.songbuttons img {
+  cursor: pointer;
+}
+.close-btn {
+  display: none;
+}
+.hamburger {
+  display: none;
+}
+.time-vol{
+  display: flex;
+  flex-direction: column;
+  align-items: self-end;
+}
+.volume{
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+
+
+.range{
+  width: 115px;
+}
+
+/* Range input styling */
+.styled-range {
+  /* -webkit-appearance: none; */
+  width: 80%; /* Set the width to match the container */
+  height: 4px; /* Height of the range track */
+  background: #ddd; /* Track color */
+  border-radius: 5px; /* Make the track rounded */
+  outline: none; /* Remove default outline */
+  cursor: pointer;
+}
+
+/* Thumb styling */
+.styled-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px; /* Thumb width */
+  height: 12px; /* Thumb height */
+  background: #007bff; /* Thumb color */
+  border-radius: 50%; /* Rounded thumb */
+  cursor: pointer; /* Show pointer on hover */
+}
+
+.styled-range::-moz-range-thumb {
+  width: 12px; /* Thumb width */
+  height: 12px; /* Thumb height */
+  background: #007bff; /* Thumb color */
+  border-radius: 50%; /* Rounded thumb */
+  cursor: pointer; /* Show pointer on hover */
+}
+
+.styled-range::-ms-thumb {
+  width: 12px; /* Thumb width */
+  height: 12px; /* Thumb height */
+  background: #007bff; /* Thumb color */
+  border-radius: 50%; /* Rounded thumb */
+  cursor: pointer; /* Show pointer on hover */
+}
+
+
+@media only screen and (max-width: 800px) {
+  .leftside {
+    position: absolute;
+    height: 97vh;
+    width: 222px;
+    z-index: 100; /* Ensure it overlays content */
+    transition: left 0.3s ease-in-out; /* Smooth slide-in transition */
+    left: -120%;
+  }
+  .hamburger {
+    display: block;
+  }
+  .rightside {
+    width: 100vw;
+  }
+  .close-btn {
+    display: block;
+  }
+  .playbar {
+    width: 96%;
+  }
+}
+@media only screen and (max-width: 693px) {
+  .btn {
+    width: 40px;
+    height: 20px;
+    border-radius: 40px;
+    font-size: small;
+    border: none;
+  }
+  .buttons {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .searchbar input {
+    width: 30vw;
+    font-size: 14px;
+  }
+  .songsinfo{
+    
+    height: 22px;
+    max-width: 36vw;
+    font-size: 10px;
+   
+  }
+}
+@media only screen and (max-width: 453px) {
+  .playbar{
+    height: 78px;
+  }
+  .aboveseekbar{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .time-vol{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    gap: 12px;
+  }
+  .volume{
+    display: flex;
+  }
+  .songsinfo{
+    max-width: 90%;
+    
+  }
+    .searchbar input {
+        width: 24vw;
+      }
+      .card {
+        width: 90vw; 
+      }
+      .spotifyplaylist{
+        max-height: 78vh;
+      }
+      
+}
+.volume>img{
+  cursor: pointer;
+}
