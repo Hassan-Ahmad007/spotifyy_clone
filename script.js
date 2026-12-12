@@ -38,13 +38,13 @@ async function getsongs(folder) {
     songul.innerHTML=songul.innerHTML+`<li>
 
 
-              <img  src="./music.svg" alt="" />
+              <img  src="./svg/music.svg" alt="" />
               <div class="musicinfo">
                 <div class="artistname">${song.replaceAll("%20"," ")}</div>
                 <div>Hassan</div>
               </div>
               <div class="playnow">
-                <img src="./playbutton.svg" alt="" />
+                <img src="./svg/playbutton.svg" alt="" />
               </div>
     
 
@@ -66,7 +66,7 @@ currentsong.src=`/${curfolder}/` + track
 if(!pause)
 {
   currentsong.play();
-  play.src = "pause.svg"; // Update the play button image to pause
+  play.src = "./svg/pause.svg"; // Update the play button image to pause
 
 }
 document.querySelector(".songsinfo").innerHTML=decodeURI(track)
@@ -94,7 +94,7 @@ let folder=e.href.split("/").slice(-2)[0];
 let a = await fetch(`http://127.0.0.1:3000/musics/${folder}/info.json`);
 let response = await a.json();
 cardcontainer.innerHTML=cardcontainer.innerHTML + `<div data-folder="${folder}" class="card">
-              <img src="./greenbutton.svg" style="width: 35px" alt="" />
+              <img src="./svg/greenbutton.svg" style="width: 35px" alt="" />
               <img
                 src="/musics/${folder}/cover.jfif"
                 alt=""
@@ -129,12 +129,12 @@ async function main() {
     play.addEventListener("click",()=>{
 if(currentsong.paused){
   currentsong.play()
-  play.src="pause.svg"
+  play.src="./svg/pause.svg"
   
 }
 else{
   currentsong.pause()
-  play.src="playbutton.svg"
+  play.src="./svg/playbutton.svg"
 }
   })
   
